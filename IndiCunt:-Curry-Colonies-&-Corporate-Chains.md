@@ -115,3 +115,5 @@ ORDER BY sentiment_score DESC;
 * Connect **corporate financial data** to trace commodification flows.
 
 ---
+
+GPT: https://chatgpt.com/share/690b19c2-463c-800c-a9ad-e8e4e6911bd3
