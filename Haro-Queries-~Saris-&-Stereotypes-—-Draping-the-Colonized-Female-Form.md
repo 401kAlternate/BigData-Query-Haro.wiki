@@ -1,15 +1,17 @@
 <html>
 <body>
-<!--StartFragment--><h2 data-start="310" data-end="385">🏗️ STRUCTURE: <em data-start="328" data-end="385">Saris &amp; Stereotypes — Draping the Colonized Female Form</em></h2>
-<div class="_tableContainer_1rjym_1"><div tabindex="-1" class="group _tableWrapper_1rjym_13 flex w-fit flex-col-reverse">
-Layer | Component | Description | Data Type | Symbolic Function
--- | -- | -- | -- | --
-1. Dataset | Cultural_Imagery_Archive | Collection of visual and textual data from advertisements, films, and social feeds depicting women in “traditional attire.” | TABLE | Acts as the loom where gender, fashion, and power intertwine
-2. Identity Fields | gender, attire_type, cultural_context, era | Encodes the sociocultural and temporal framing of the female body | STRING | Distinguishes between self-expression and imposed identity
-3. Representation Metrics | modesty_score, eroticization_index, agency_coefficient | Quantifies how the sari is both revered and restraining | FLOAT | Captures paradox between respectability and repression
-4. Gaze Variables | camera_angle, narrative_voice, viewer_response | Measures how perspective enforces or subverts objectification | FLOAT / STRING | Maps the choreography of the colonial gaze
-5. Output Variables | Cultural_Control_Index, Sensual_Subjugation_Ratio, Visibility_Type | Derived indicators of how tradition and desire mask patriarchy | FLOAT / STRING | Diagnoses the sari as a colonial script disguised as sanctity
-6. Meta Command | DRAPE('body', 'history'), UNDRESS('narrative') | Ritual prompts for revealing power beneath ornament | FUNCTION | Transforms critique into embodied awareness
+<table border="1">
+<thead>
+<tr><th>1. Dataset</th><th>Cultural_Imagery_Archive</th><th>Collection of visual and textual data from advertisements, films, and social feeds depicting women in “traditional attire.”</th><th>TABLE</th><th>Acts as the loom where gender, fashion, and power intertwine</th></tr>
+</thead>
+<tbody>
+<tr><td>2. Identity Fields</td><td>gender, attire_type, cultural_context, era</td><td>Encodes the sociocultural and temporal framing of the female body</td><td>STRING</td><td>Distinguishes between self-expression and imposed identity</td></tr>
+<tr><td>3. Representation Metrics</td><td>modesty_score, eroticization_index, agency_coefficient</td><td>Quantifies how the sari is both revered and restraining</td><td>FLOAT</td><td>Captures paradox between respectability and repression</td></tr>
+<tr><td>4. Gaze Variables</td><td>camera_angle, narrative_voice, viewer_response</td><td>Measures how perspective enforces or subverts objectification</td><td>FLOAT / STRING</td><td>Maps the choreography of the colonial gaze</td></tr>
+<tr><td>5. Output Variables</td><td>Cultural_Control_Index, Sensual_Subjugation_Ratio, Visibility_Type</td><td>Derived indicators of how tradition and desire mask patriarchy</td><td>FLOAT / STRING</td><td>Diagnoses the sari as a colonial script disguised as sanctity</td></tr>
+<tr><td>6. Meta Command</td><td>DRAPE('body', 'history'), UNDRESS('narrative')</td><td>Ritual prompts for revealing power beneath ornament</td><td>FUNCTION</td><td>Transforms critique into embodied awareness</td></tr>
+</tbody>
+</table>
 
 </div></div>
 <hr data-start="1870" data-end="1873">
